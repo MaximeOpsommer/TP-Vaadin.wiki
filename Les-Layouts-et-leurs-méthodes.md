@@ -7,7 +7,7 @@ Mettre la taille en undefined -> this.setSizeUndefined();
 ## Ajouter des composants -> 
 this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);
 
-# Le HorizontalLayout :
+## Le HorizontalLayout :
 
 Utile pour mettre par exemple deux bouttons l'un a coté de l'autre. 
 HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);
