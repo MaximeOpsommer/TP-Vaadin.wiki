@@ -45,7 +45,10 @@
 
 ### Les Grids :
 
-Utile pour faire par exemple des tableaux, utilisé dans MyUi.
-* `private Grid<Customer> grid = new Grid<>(Customer.class);`
+**Utile pour faire par exemple des tableaux, utilisé dans MyUi.**
+* `private Grid<Customer> MonGrid = new Grid<>(Customer.class);`
+
+** Mettre des colonnes dans le Grid:**
+* `MonGrid.setColumns("Nom", "Prénom", "Anniversaire");`
 
 grid.asSingleSelect().clear();
