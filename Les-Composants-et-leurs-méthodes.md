@@ -10,11 +10,11 @@
 
 `private Button MonBouton = new Button("Mon Bouton");`
 
-Ajout d'un événement sur le bouton ->
-MonBouton.addClickListener(e -> this.MaMéthode());
+**Ajout d'un événement sur le bouton:**
+`MonBouton.addClickListener(e -> this.MaMéthode());`
 
-Ajout d'un StyleName ->
-MonBouton.setStyleName(ValoTheme.BUTTON_PRIMARY); // Ici le thème de base
+**Ajout d'un StyleName:**
+`MonBouton.setStyleName(ValoTheme.BUTTON_PRIMARY); // Ici le thème de base`
 
-Ajout d'un Raccourci clavier ->
-MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER
+**Ajout d'un Raccourci clavier:**
+`MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER`
