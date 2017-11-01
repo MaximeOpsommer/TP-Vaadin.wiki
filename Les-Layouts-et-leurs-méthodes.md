@@ -1,4 +1,4 @@
-## Le FormLayout ### (C'est la classe de CustomerForm) ## :
+### Le FormLayout :
 
 Pour ce TP, il est constitué d'un binder et d'un UI.
 
