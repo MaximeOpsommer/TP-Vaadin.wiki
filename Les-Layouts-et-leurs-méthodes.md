@@ -14,21 +14,14 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
 **Constructeur recommandé d'un FormLayout :**
-***
-` public CustomerForm(MyUI myUI) {`
-***
-1. Assigner son UI
-***
-2. Mettre sa taille en indéfini
-***
-3. Créer et ajouter ses Layouts et Composants
-***
-` binder.bindInstanceFields(this);`
-***
-4. Ajouter les évènements
-***
-`}`
 
+* ` public CustomerForm(MyUI myUI) {`
+* Assigner son UI
+* Mettre sa taille en indéfini
+* Créer et ajouter ses Layouts et Composants
+* ` binder.bindInstanceFields(this);`
+* Ajouter les évènements
+* `}`
 
 ### Le HorizontalLayout :
 
