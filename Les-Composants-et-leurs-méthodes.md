@@ -7,6 +7,9 @@
 
 `private TextField MonTextFieldNom = new TextField("Prenom");`
 
+Ajout d'un Texte d'attente dans le TextField : 
+`MonTextField.setCaption("Ecrit dans ce textfield");`
+
 ### Les DateFields :
 
 `private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
