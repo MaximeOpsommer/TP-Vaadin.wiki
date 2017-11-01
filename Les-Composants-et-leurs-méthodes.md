@@ -51,4 +51,7 @@
 **Mettre des noms de colonnes dans le Grid:**
 * `MonGrid.setColumns("Nom", "Prénom", "Anniversaire");`
 
+**Mettre des Items dans le Grid:**
+* `MonGrid.setItems(MesItems); // MesItems = List<Item>`
+
 grid.asSingleSelect().clear();
