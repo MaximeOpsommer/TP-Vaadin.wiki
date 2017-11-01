@@ -4,4 +4,5 @@ Qu'est ce c'est
 
 ### Le UI :
 
-Qu'est ce c'est
+**Mettre le contenu dans le UI:**
+* `this.setContent(MonContenu);`
