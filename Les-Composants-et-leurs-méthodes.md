@@ -6,6 +6,9 @@
 **Utiliser la valeur du composent :**
 * `MonComposant.getValue();`
 
+**Maximiser la taille du composant:**
+* `MonComposant.setSizeFull();`
+
 ### Les TextFields :
 
 * `private TextField MonTextFieldNom = new TextField("Prenom");`
@@ -36,3 +39,7 @@
 
 **Ajout d'un Raccourci clavier:**
 * `MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER`
+
+### Les Grids :
+
+Utile pour faire par exemple des tableaux.
