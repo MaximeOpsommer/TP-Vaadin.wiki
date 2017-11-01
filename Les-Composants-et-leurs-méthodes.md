@@ -1,7 +1,7 @@
 ### Pour tous les Composants :
 
 **Rendre visible ou non un composant :**
-`MonComposant.setVisible(BOOLOEAN);`
+* `MonComposant.setVisible(BOOLOEAN);`
 
 ### Les TextFields :
 
