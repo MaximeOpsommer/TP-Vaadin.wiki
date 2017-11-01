@@ -1,3 +1,8 @@
+### Pour tous les Layouts :
+
+**Rendre visible ou non un layout:**
+`this.setVisible(BOOLOEAN);`
+
 ### Le FormLayout :
 
 Pour ce TP, il est constitué d'un binder et d'un UI.
