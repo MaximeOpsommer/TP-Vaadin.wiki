@@ -57,7 +57,7 @@
 **Pour ajouter un eévènement lors de la selection d'une ligne:**
 * `MonGrid.asSingleSelect().addValueChangeListener(e -> this.MaMéthode());`
 * _Si tu clique sur une ligne du tableau, le e contient l'Item en question._
-* _Si l'item est déselectionné, l'évènement sera appelé avec e contient null._
+* _Si l'item est désélectionné, l'évènement sera appelé avec e contient null._
 
 **Pour Désélectionner l'Item**
 * `MonGrid.asSingleSelect().clear();`
