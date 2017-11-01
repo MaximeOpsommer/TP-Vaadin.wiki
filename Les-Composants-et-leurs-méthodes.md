@@ -13,6 +13,10 @@
 **Ajout d'un titre :**
 `MonTextField.setCaption("Titre");`
 
+**Ajout d'un évènement lors du changement du textfield:**
+* `MonTextField.addValueChangeListener(e -> updateList());`
+* `MonTextField.setValueChangeMode(ValueChangeMode.LAZY);`
+
 ### Les DateFields :
 
 `private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
