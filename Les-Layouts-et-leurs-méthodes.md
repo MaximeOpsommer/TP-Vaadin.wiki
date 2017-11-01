@@ -1,7 +1,7 @@
 ### Pour tous les Layouts :
 
 **Rendre visible ou non un layout:**
-`this.setVisible(BOOLOEAN);`
+* `this.setVisible(BOOLOEAN);`
 
 **Ajouter des composants :** 
 * `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
