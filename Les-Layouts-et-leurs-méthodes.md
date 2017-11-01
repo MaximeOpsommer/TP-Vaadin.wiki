@@ -9,6 +9,7 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
 **Constructeur recommander d'un FormLayout :**
+***
 ` public CustomerForm(MyUI myUI) {`
 ***
 1. Assigné son UI
