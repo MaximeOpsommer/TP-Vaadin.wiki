@@ -5,13 +5,13 @@
 
 ### Les TextFields :
 
-`private TextField MonTextFieldNom = new TextField("Prenom");`
+* `private TextField MonTextFieldNom = new TextField("Prenom");`
 
 **Ajout d'un texte d'attente (placeholder) dans le TextField:**
-`MonTextField.setPlaceholder("Ecrit dans ce textfield");`
+* `MonTextField.setPlaceholder("Ecrit dans ce textfield");`
 
 **Ajout d'un titre :**
-`MonTextField.setCaption("Titre");`
+* `MonTextField.setCaption("Titre");`
 
 **Ajout d'un évènement lors du changement du textfield:**
 * `MonTextField.addValueChangeListener(e -> MaMéthode());`
@@ -19,17 +19,17 @@
 
 ### Les DateFields :
 
-`private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
+* `private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
 
 ### Les Buttons :
 
-`private Button MonBouton = new Button("Mon Bouton");`
+* `private Button MonBouton = new Button("Mon Bouton");`
 
 **Ajout d'un événement sur le bouton:**
-`MonBouton.addClickListener(e -> this.MaMéthode());`
+* `MonBouton.addClickListener(e -> this.MaMéthode());`
 
 **Ajout d'un StyleName:**
-`MonBouton.setStyleName(ValoTheme.BUTTON_PRIMARY); // Ici le thème de base`
+* `MonBouton.setStyleName(ValoTheme.BUTTON_PRIMARY); // Ici le thème de base`
 
 **Ajout d'un Raccourci clavier:**
-`MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER`
+* `MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER`
