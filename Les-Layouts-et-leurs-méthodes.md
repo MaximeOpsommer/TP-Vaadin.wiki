@@ -39,4 +39,4 @@ Utile pour mettre par exemple un filtre est son bouton d'action de manière desi
 * `CssLayout LayoutFilterCool = new CssLayout();`
 
 **Mettre un style au Layout:**
-* `LayoutFilterCool.setStyleName(ValoTheme.LAYOUT_COMPONENT_GROUP);`
+* `LayoutFilterCool.setStyleName(ValoTheme.LAYOUT_COMPONENT_GROUP); // Ici le thème basic`
