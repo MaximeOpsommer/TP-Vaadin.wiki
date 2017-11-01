@@ -1,29 +1,14 @@
-Le FormLayout (C'est la classe de CustomerForm) :
+### Les TextFields :
 
-Pour ce TP, il est constitué d'un binder et d'un UI.
+`private TextField MonTextFieldNom = new TextField("Prenom");`
 
-Mettre la taille en undefined ->
-this.setSizeUndefined();
+### Les DateFields :
 
-Ajouter des composants ->
-this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);
+`private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
 
-Le HorizontalLayout :
+### Les Buttons :
 
-Utile pour mettre par exemple deux bouttons l'un a coté de l'autre.
-HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);
-
-Les TextFields :
-
-private TextField MonTextFieldNom = new TextField("Prenom");
-
-Les DateFields :
-
-private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");
-
-Les Buttons :
-
-private Button MonBouton = new Button("Mon Bouton");
+`private Button MonBouton = new Button("Mon Bouton");`
 
 Ajout d'un événement sur le bouton ->
 MonBouton.addClickListener(e -> this.MaMéthode());
