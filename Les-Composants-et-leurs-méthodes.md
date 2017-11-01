@@ -14,8 +14,8 @@
 `MonTextField.setCaption("Titre");`
 
 **Ajout d'un évènement lors du changement du textfield:**
-* `MonTextField.addValueChangeListener(e -> updateList());`
-* `MonTextField.setValueChangeMode(ValueChangeMode.LAZY);`
+* `MonTextField.addValueChangeListener(e -> MaMéthode());`
+* `MonTextField.setValueChangeMode(ValueChangeMode.LAZY); // Change mode basic`
 
 ### Les DateFields :
 
