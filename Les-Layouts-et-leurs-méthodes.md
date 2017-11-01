@@ -34,3 +34,8 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 
 Utile pour mettre par exemple deux bouttons l'un a coté de l'autre. 
 `HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);`
+
+### Le VerticalLayout :
+
+Utile pour mettre par exemple tout ce dont vous avez besoin dans le UI.
+`final VerticalLayout layout = new VerticalLayout();`
