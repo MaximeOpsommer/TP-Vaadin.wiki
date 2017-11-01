@@ -12,7 +12,7 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 ***
 ` public CustomerForm(MyUI myUI) {`
 ***
-1. Assigné son UI
+1. Assigner son UI
 ***
 2. Mettre sa taille en indéfini
 ***
