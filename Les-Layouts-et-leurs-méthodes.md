@@ -8,10 +8,10 @@
 Pour ce TP, il est constitué d'un binder et d'un UI.
 
 **Mettre la taille en undefined:**
-`this.setSizeUndefined();`
+* `this.setSizeUndefined();`
 
 **Ajouter des composants :** 
-`this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
+* `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
 **Constructeur recommandé d'un FormLayout :**
 
@@ -26,9 +26,9 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 ### Le HorizontalLayout :
 
 Utile pour mettre par exemple deux bouttons l'un a coté de l'autre. 
-`HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);`
+* `HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);`
 
 ### Le VerticalLayout :
 
 Utile pour mettre par exemple tout ce dont vous avez besoin dans le UI.
-`final VerticalLayout layout = new VerticalLayout();`
+* `final VerticalLayout layout = new VerticalLayout();`
