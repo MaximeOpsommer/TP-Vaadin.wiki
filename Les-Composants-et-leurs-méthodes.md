@@ -59,7 +59,7 @@
 * _Si tu clique sur une ligne du tableau, le e contient l'Item en question._
 * _Si l'item est désélectionné, l'évènement sera appelé avec e contient null._
 
-**Pour Désélectionner l'Item**
+**Pour Désélectionner l'Item:**
 * `MonGrid.asSingleSelect().clear();`
 
 
