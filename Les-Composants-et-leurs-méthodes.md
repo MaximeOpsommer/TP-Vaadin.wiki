@@ -40,6 +40,12 @@
 **Ajout d'un Raccourci clavier:**
 * `MonBouton.setClickShortcut(KeyCode.ENTER); // Ici ENTER`
 
+**Ajout d'une description:**
+* `MonBouton.setDescription("Ceci est une description");`
+
 ### Les Grids :
 
-Utile pour faire par exemple des tableaux.
+Utile pour faire par exemple des tableaux, utilisé dans MyUi.
+* `private Grid<Customer> grid = new Grid<>(Customer.class);`
+
+grid.asSingleSelect().clear();
