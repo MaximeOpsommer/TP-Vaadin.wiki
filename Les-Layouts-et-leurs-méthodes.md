@@ -3,15 +3,15 @@
 **Rendre visible ou non un layout:**
 `this.setVisible(BOOLOEAN);`
 
+**Ajouter des composants :** 
+* `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
+
 ### Le FormLayout :
 
 Pour ce TP, il est constitué d'un binder et d'un UI.
 
 **Mettre la taille en undefined:**
 * `this.setSizeUndefined();`
-
-**Ajouter des composants :** 
-* `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
 **Constructeur recommandé d'un FormLayout :**
 
@@ -32,3 +32,11 @@ Utile pour mettre par exemple deux bouttons l'un a coté de l'autre.
 
 Utile pour mettre par exemple tout ce dont vous avez besoin dans le UI.
 * `final VerticalLayout layout = new VerticalLayout();`
+
+### Le CssLayout :
+
+Utile pour mettre par exemple un filtre est son bouton d'action de manière design.
+* `CssLayout LayoutFilterCool = new CssLayout();`
+
+**Mettre un style au Layout:**
+* `LayoutFilterCool.setStyleName(ValoTheme.LAYOUT_COMPONENT_GROUP);`
