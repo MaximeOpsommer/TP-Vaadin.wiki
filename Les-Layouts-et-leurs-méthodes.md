@@ -16,7 +16,7 @@ Pour ce TP, il est constitué d'un binder et d'un UI.
 ***
 2. Mettre sa taille en indéfini
 ***
-3. Créer et ajouter c'est Layouts et Composants
+3. Créer et ajouter ses Layouts et Composants
 ***
 ` binder.bindInstanceFields(this);`
 ***
