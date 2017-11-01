@@ -31,7 +31,7 @@
 
 ### Le HorizontalLayout :
 
-Utile pour mettre par exemple deux bouttons l'un a coté de l'autre. 
+Utile pour mettre par exemple deux boutons l'un a coté de l'autre. 
 * `HorizontalLayout MonLayoutMesBoutons= new HorizontalLayout(MonPremierBouton, MonDeuxiemeBouton);`
 
 ### Le VerticalLayout :
