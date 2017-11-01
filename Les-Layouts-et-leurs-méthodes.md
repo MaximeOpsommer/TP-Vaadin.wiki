@@ -7,7 +7,7 @@
 * `MonLayout.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
 **Gérer le ratio de visibilité des composants :**
-*. MonLayout.setExpandRatio(MonComposant, 1);
+* `MonLayout.setExpandRatio(MonComposant, 1); // MonComposant prendra toute la place`
 
 **Plus d'info sur les layouts :**
 * https://vaadin.com/docs/v8/framework/layout/layout-settings.html
