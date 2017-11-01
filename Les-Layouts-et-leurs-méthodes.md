@@ -13,7 +13,7 @@
 * https://vaadin.com/docs/v8/framework/layout/layout-settings.html
 ### Le FormLayout :
 
-Pour ce TP, il est constitué d'un binder et d'un UI.
+* `private CustomerForm form = new CustomerForm(this);`
 
 **Mettre la taille en undefined:**
 * `this.setSizeUndefined();`
