@@ -56,7 +56,7 @@
 
 **Pour ajouter un eévènement lors de la selection d'une ligne:**
 * `MonGrid.asSingleSelect().addValueChangeListener(e -> this.MaMéthode());`
-_Ici, le e contient null si tu clique sur autre chose que le tableau._
+* _Ici, le e contient null si tu clique sur autre chose que le tableau._
 
 **Pour ne plus avoir de ligne selectionnée**
 * `MonGrid.asSingleSelect().clear();`
