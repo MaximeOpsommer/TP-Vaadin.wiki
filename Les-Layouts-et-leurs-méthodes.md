@@ -1,11 +1,16 @@
 ### Pour tous les Layouts :
 
 **Rendre visible ou non un layout:**
-* `this.setVisible(BOOLOEAN);`
+* `MonLayout.setVisible(BOOLOEAN);`
 
 **Ajouter des composants :** 
-* `this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
+* `MonLayout.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);`
 
+**Gérer le ratio de visibilité des composants :**
+*. MonLayout.setExpandRatio(MonComposant, 1);
+
+**Plus d'info sur les layouts :**
+* https://vaadin.com/docs/v8/framework/layout/layout-settings.html
 ### Le FormLayout :
 
 Pour ce TP, il est constitué d'un binder et d'un UI.
