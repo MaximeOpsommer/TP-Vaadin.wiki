@@ -10,6 +10,9 @@
 **Ajout d'un texte d'attente (placeholder) dans le TextField:**
 `MonTextField.setPlaceholder("Ecrit dans ce textfield");`
 
+**Ajout d'un titre :**
+`MonTextField.setCaption("Titre");`
+
 ### Les DateFields :
 
 `private DateField MonDateFieldAnniversaire = new DateField("Anniversaire");`
