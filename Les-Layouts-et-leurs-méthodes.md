@@ -2,7 +2,8 @@
 
 Pour ce TP, il est constitué d'un binder et d'un UI.
 
-Mettre la taille en undefined -> this.setSizeUndefined();
+**Mettre la taille en undefined:**
+ this.setSizeUndefined();
 
 **Ajouter des composants :** 
 this.addComponents(MonTextFieldNom, MonTextFieldPrenom, MonDateFieldAnniversaire, MonLayoutMesBoutons);
