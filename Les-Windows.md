@@ -8,4 +8,4 @@
 * `this.setResizable(boolean);`
 
 **Attribuer le contenu de la fenêtre**
-* this.setContent(content);
+* `this.setContent(content);`
