@@ -37,6 +37,11 @@
 
 **Ajout d'un événement sur le bouton:**
 * `MonBouton.addClickListener(e -> this.MaMéthode());`
+* Si il y a plusieurs méthodes
+* `MonBouton.addClickListener(e -> {`
+* `this.MaMéthode1());`
+* `this.MaMéthode2());`
+* `});`
 
 **Ajout d'un StyleName:**
 * `MonBouton.setStyleName(ValoTheme.BUTTON_PRIMARY); // Ici le thème de base`
@@ -46,6 +51,9 @@
 
 **Ajout d'une description:**
 * `MonBouton.setDescription("Ceci est une description");`
+
+**Rendre un bouton disable**
+* `MonBouton.SetEnable(boolean);`
 
 ### Les Grids :
 
