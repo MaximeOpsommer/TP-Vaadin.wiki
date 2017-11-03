@@ -62,6 +62,7 @@
 
 **Mettre des noms de colonnes dans le Grid:**
 * `MonGrid.setColumns("Nom", "Prénom", "Anniversaire");`
+* Ici les noms des colonnes doivent être les mêmes que les attributs de la Classe mis en paramètre de Grid.
 
 **Mettre des Items dans le Grid:**
 * `MonGrid.setItems(MesItems); // MesItems = List<Item>`
