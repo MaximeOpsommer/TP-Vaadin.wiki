@@ -3,8 +3,11 @@
 **Rendre visible ou non un composant :**
 * `MonComposant.setVisible(BOOLOEAN);`
 
-**Utiliser la valeur du composent :**
+**Utiliser la valeur du composant :**
 * `MonComposant.getValue();`
+
+**Mettre une valeur à un composant :**
+* `MonComposant.setValue(valeur);`
 
 **Maximiser la taille du composant:**
 * `MonComposant.setSizeFull();`
@@ -63,6 +66,10 @@
 **Mettre des noms de colonnes dans le Grid:**
 * `MonGrid.setColumns("Nom", "Prénom", "Anniversaire");`
 * Ici les noms des colonnes doivent être les mêmes que les attributs de la Classe mis en paramètre de Grid.
+* Les getters et les setters doivent aussi suivre une nomenclature particulière.
+* `private String firstName;`
+* `public String getFirstName();`
+* `public void setFirstName();`
 
 **Mettre des Items dans le Grid:**
 * `MonGrid.setItems(MesItems); // MesItems = List<Item>`
