@@ -9,6 +9,10 @@
 **Maximiser la taille du composant:**
 * `MonComposant.setSizeFull();`
 
+### Les Labels :
+
+* `Label MonLabel = new Label("Ceci est un label");`
+
 ### Les TextFields :
 
 * `private TextField MonTextFieldNom = new TextField("Prenom");`
