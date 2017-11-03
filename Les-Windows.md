@@ -9,3 +9,6 @@
 
 **Attribuer le contenu de la fenêtre :**
 * `this.setContent(content);`
+
+**Fermer la fenêtre**
+* `this.close();`
