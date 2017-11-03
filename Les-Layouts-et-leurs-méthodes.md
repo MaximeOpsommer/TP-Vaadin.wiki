@@ -9,25 +9,11 @@
 **Gérer le ratio de visibilité des composants :**
 * `MonLayout.setExpandRatio(MonComposant, 1); // MonComposant prendra toute la place`
 
+**Gérer la disposition des composants**
+* `MonLayout.setComponentAlignment(composant, Aligment.BOTTOM_CENTER); Ici un alignment basic`
+
 **Plus d'infos sur les layouts :**
 * https://vaadin.com/docs/v8/framework/layout/layout-settings.html
-### Le FormLayout :
-
-**Utilisé dans myUI:**
-* `private CustomerForm form = new CustomerForm(this);`
-
-**Mettre la taille en undefined:**
-* `this.setSizeUndefined();`
-
-**Constructeur recommandé d'un FormLayout :**
-
-* ` public CustomerForm(MyUI myUI) {`
-* Assigner son UI
-* Mettre sa taille en indéfini
-* Créer et ajouter ses Layouts et Composants
-* ` binder.bindInstanceFields(this);`
-* Ajouter les évènements
-* `}`
 
 ### Le HorizontalLayout :
 
