@@ -1,6 +1,10 @@
 ### Le Binder :
 
-Qu'est ce c'est
+**Retrouver les informations du contenu**
+* `binder.bindInstanceFields(this);`
+
+**Mettre les informations du binder dans le customer**
+* `binder.setBean(customer);`
 
 ### Le UI :
 
