@@ -9,7 +9,7 @@
 **Gérer le ratio de visibilité des composants :**
 * `MonLayout.setExpandRatio(MonComposant, 1); // MonComposant prendra toute la place`
 
-**Gérer la disposition des composants**
+**Gérer la disposition des composants :**
 * `MonLayout.setComponentAlignment(composant, Aligment.BOTTOM_CENTER); Ici un alignment basic`
 
 **Plus d'infos sur les layouts :**
